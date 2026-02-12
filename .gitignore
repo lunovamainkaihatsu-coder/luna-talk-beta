@@ -1,0 +1,23 @@
+# --- secrets / local ---
+.env
+*.env
+
+# --- python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- streamlit ---
+.streamlit/
+
+# --- app data (PRIVATE) ---
+data/
+*.json
+
+# --- generated voice ---
+assets/voice_luna.mp3
+
+# --- OS ---
+.DS_Store
+Thumbs.db
